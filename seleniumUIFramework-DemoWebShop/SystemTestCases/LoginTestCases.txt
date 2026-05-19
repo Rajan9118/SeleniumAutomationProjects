@@ -1,0 +1,18 @@
+TC_001
+Scenario:Verify if the user is able to login with valid credential
+Required Data: URL=https://demowebshop.tricentis.com/
+               Email=rajankushwaha@gmail.com
+               Password=Rajan@123
+               
+Steps:
+
+1.Lunch Browser (Chrome)
+2.Navigate to DemoWebShop
+3.click on Login Link
+4.Enter valid email and password
+5.Click on login Button
+6.Click on Account link (Email and Password)
+7.Verify if user is navigate to "my account" page
+8.Click on Login Link
+9.Verify if user is navigate to home page.
+              
